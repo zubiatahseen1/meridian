@@ -1,4 +1,4 @@
-import { Button, heroui } from "@heroui/react";
+import { Button } from "@heroui/react";
 import { useTheme } from "@heroui/use-theme";
 import { Moon, Sun } from "lucide-react";
 
