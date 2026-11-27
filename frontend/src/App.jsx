@@ -4,7 +4,6 @@ import HomePage from "./pages/Home/HomePage";
 import ClientsPage from "./pages/Clients/ClientsPage";
 import Unauthorized from "./pages/Unauthorized";
 import NotFound from "./pages/NotFound";
-import { Home } from "lucide-react";
 
 const router = createBrowserRouter([
   {

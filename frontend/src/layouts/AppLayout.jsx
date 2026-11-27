@@ -1,5 +1,6 @@
 import { NavLink, Outlet } from "react-router-dom";
 import { navItems } from "../config/nav";
+import ThemeSwitcher from "../components/ThemeSwitcher";
 
 export default function AppLayout() {
   return (
@@ -28,6 +29,7 @@ export default function AppLayout() {
           <span className="text-small text-default-500">
             Signed in as Demo User
           </span>
+          <ThemeSwitcher />
         </header>
         <main className="flex-1 p-6">
           <Outlet />
