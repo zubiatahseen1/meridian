@@ -14,7 +14,7 @@ export default function AppLayout() {
               to={path}
               end={path === "/"}
               className={({ isActive }) =>
-                `flex items-center gap-3 rounded-medium px-3 py-2 text-small ${isActive ? "bg-primary-50 font-medium text-primary" : "text-default-600 hover:bg-default-100"}`
+                `flex items-center gap-3 rounded-medium px-3 py-2 text-small ${isActive ? "bg-secondary-50 font-medium text-primary" : "text-default-600 hover:bg-default-100"}`
               }
             >
               <Icon size={18} />
@@ -23,7 +23,6 @@ export default function AppLayout() {
           ))}
         </nav>
       </aside>
-
       <div className="flex flex-1 flex-col">
         <header className="flex h-16 items-center justify-end border-b border-default-200 bg-content1 px-6">
           <span className="text-small text-default-500">
